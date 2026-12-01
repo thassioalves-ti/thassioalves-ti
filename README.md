@@ -8,6 +8,9 @@ rotinas que tomam tempo da TI de pequenas e médias empresas.
 - 👤 **Admissão e desligamento automáticos**: conta, licença, grupos, caixa compartilhada e bloqueio de acesso em minutos
 - 💰 **Auditoria de licenças Microsoft 365**: quanto a empresa paga por licença parada, em R$ por mês
 - 💻 **Relatórios do Intune**: dispositivos fora da política, sem criptografia ou sem sincronizar
+- 📦 **Inventário de hardware e software**: modelos, Windows 10 ainda em uso, disco cheio e programas não autorizados
+- 🔐 **Segurança de contas**: quem está sem MFA, admins vulneráveis e convidados esquecidos
+- 🚀 **Windows Autopilot**: importação de hash em lote e relatório de equipamentos sem perfil ou sem registro
 - 🧹 **Limpeza do Active Directory**: contas e computadores esquecidos, com quarentena antes de excluir
 
 **Como trabalho**
