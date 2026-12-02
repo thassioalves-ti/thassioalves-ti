@@ -25,5 +25,3 @@ mínimo com MFA, e cada execução fica registrada em log.
 `PowerShell` · `Microsoft Graph` · `Microsoft 365` · `Intune` · `Entra ID` · `Exchange Online` · `Defender` · `Active Directory`
 
 **Formação:** Bacharel em Sistemas de Informação · Manutenção de Hardware e Redes de Computadores
-
-📩 Aberto a projetos pontuais e suporte mensal.
